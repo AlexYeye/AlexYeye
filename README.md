@@ -5,6 +5,7 @@ Trabalho na ponte entre **hardware e software**: firmware para ESP32 e Arduino, 
 painéis embarcados em Linux e, do outro lado, aplicações web em tempo real e jogos em C++.
 
 - 🏎️ Desenvolvo a eletrônica e a telemetria do carro da equipe **Mountain Baja** (Baja SAE)
+- ⚡ Criei o [**TriFácil**](https://alexyeye.github.io/trifacil/), que resolve circuitos trifásicos com o passo a passo
 - 🎲 Construindo um **Virtual Tabletop** web em tempo real (React + FastAPI + WebSocket)
 - 🎮 Estudando arquitetura de jogos e POO com **C++ e SFML**
 - 🌱 Aprendendo agora: FreeRTOS no ESP32, testes automatizados e CMake
@@ -12,6 +13,12 @@ painéis embarcados em Linux e, do outro lado, aplicações web em tempo real e 
 ---
 
 ## 🚀 Projetos
+
+### ⚡ [TriFácil](https://github.com/AlexYeye/trifacil) · [**usar online**](https://alexyeye.github.io/trifacil/)
+Resolve circuitos trifásicos de Circuitos 2 (Y e Δ, equilibrados ou não, com linha e neutro) e mostra a
+resolução passo a passo, com diagramas fasoriais e balanço de potência. Motor de cálculo testado com Vitest
+e publicado automaticamente pelo GitHub Actions.
+`React` `TypeScript` `Vite` `KaTeX` `Vitest` `GitHub Actions` `GitHub Pages`
 
 ### 🎲 Paranormal VTT · 🔒 privado
 Mesa virtual 2D no navegador para jogar *Ordem Paranormal* com os amigos. O mestre controla
@@ -41,9 +48,9 @@ Experimentos com GPS, LCD I2C, medidor de RPM e LED RGB usados no desenvolviment
 
 **Embarcados:** ESP32 · Arduino · CAN bus (MCP2515) · Serial/UART · I2C · Le Potato / Linux
 
-**Web e back-end:** React · Vite · FastAPI · WebSocket
+**Web e back-end:** React · Vite · FastAPI · WebSocket · KaTeX
 
-**Ferramentas:** Git · GitHub Actions · pytest · Ruff · SFML · Pygame · Godot
+**Ferramentas:** Git · GitHub Actions · GitHub Pages · Vitest · pytest · Ruff · SFML · Pygame · Godot
 
 ---
 
